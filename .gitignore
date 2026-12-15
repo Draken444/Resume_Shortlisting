@@ -1,0 +1,12 @@
+﻿.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+uploads/
+
+.vscode/
+
+node_modules/
+.DS_Store

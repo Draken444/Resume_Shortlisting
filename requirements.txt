@@ -1,0 +1,10 @@
+﻿streamlit
+openai
+pymupdf
+python-docx
+pytesseract
+pillow
+python-dotenv
+pydantic
+tiktoken
+requests
