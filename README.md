@@ -1,4 +1,4 @@
-﻿# Resume Shortlister
+# Resume Shortlister
 
 Streamlit application for AI-assisted resume review. OpenAI creates the final rankings and evaluations. For batches above 35 resumes, the design uses Jev for initial screening before OpenAI evaluates the selected candidates' complete resumes.
 
@@ -24,3 +24,7 @@ Scanned PDF and image OCR requires the Tesseract executable to be installed sepa
 - OpenAI final evaluation includes a complete-input token estimate and refuses oversized requests without truncating or splitting them.
 - Jev integration is pending confirmation of its official endpoint, authentication, request and response schemas, and limits. Batches over 35 currently report this missing integration instead of guessing.
 - Evaluation requires an OpenAI key in `.env`.
+
+## GitHub Actions deployment
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for one-time Google Cloud Workload Identity setup and automatic deployment from pushes to main.
