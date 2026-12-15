@@ -1,4 +1,3 @@
-"""Validate OpenAI evaluation output without changing ranks or scores."""
 REQUIRED_FIELDS = {
     "candidate_id", "rank", "compatibility_score", "strengths", "weaknesses",
     "salary_compatibility", "selection_explanation", "recommendation",

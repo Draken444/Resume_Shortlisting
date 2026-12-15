@@ -1,4 +1,3 @@
-"""Shared application settings."""
 import os
 from pathlib import Path
 

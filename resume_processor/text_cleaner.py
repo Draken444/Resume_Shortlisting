@@ -1,4 +1,3 @@
-"""Normalize extracted text while preserving meaningful content."""
 import re
 
 

@@ -1,7 +1,5 @@
-"""Load resumes and retain stable IDs and original file references."""
 from pathlib import Path
 from uuid import uuid4
-
 from config.settings import SUPPORTED_EXTENSIONS
 
 
@@ -24,14 +22,12 @@ def _record(name, data, path=None):
 
 
 def load_resume_files(files):
-    """Build candidate records from Streamlit uploaded file-like objects."""
     return [_record(getattr(file, "name", "resume"),
                     file.getvalue() if hasattr(file, "getvalue") else file.read())
             for file in files]
 
 
 def load_resume_paths(paths):
-    """Build candidate records from local files or directories, recursively."""
     records = []
     for item in paths:
         path = Path(item)

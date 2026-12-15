@@ -1,4 +1,3 @@
-"""OpenAI final evaluation client; OpenAI alone assigns final scores and ranks."""
 import json
 import tiktoken
 from openai import OpenAI

@@ -1,4 +1,3 @@
-"""Extract text from PDFs, using OCR for scanned pages."""
 from io import BytesIO
 
 import fitz

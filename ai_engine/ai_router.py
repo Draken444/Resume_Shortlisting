@@ -1,4 +1,3 @@
-"""Route candidate batches; OpenAI produces all final evaluations."""
 from config.settings import RESUME_THRESHOLD
 from ai_engine.jev_client import screen_candidates
 from ai_engine.openai_client import evaluate_candidates

@@ -1,4 +1,3 @@
-"""Resume Shortlister: Streamlit interface and workflow orchestration."""
 from html import escape
 
 import streamlit as st

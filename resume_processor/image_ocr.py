@@ -1,4 +1,3 @@
-"""OCR image resumes and scanned pages."""
 from io import BytesIO
 from PIL import Image
 import pytesseract

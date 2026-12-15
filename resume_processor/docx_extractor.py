@@ -1,4 +1,3 @@
-"""Extract text from DOCX documents."""
 from io import BytesIO
 from docx import Document
 
